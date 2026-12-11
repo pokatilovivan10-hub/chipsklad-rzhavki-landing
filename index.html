@@ -21,12 +21,21 @@
   <!-- /Yandex.Metrika counter -->
 <style>
 .hero h1{font-size:clamp(39px,6.1vw,86px)}.tariff-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tariff{margin:12px 0;color:#122d2c}.tariff strong{font-size:clamp(27px,4vw,47px);letter-spacing:-.05em}.map-frame{margin:24px 0 16px;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:#e8ede7}.map-frame iframe{display:block;width:100%;height:380px;border:0}a:focus-visible{outline:3px solid #825800;outline-offset:4px}@media(max-width:620px){.tariff-grid{grid-template-columns:1fr}.map-frame iframe{height:300px}}
-.site-photo{margin:24px 0 0}.site-photo img{width:100%;display:block;max-height:520px;object-fit:cover;border-radius:16px}.site-photo figcaption{margin-top:12px;color:var(--ink)}.faq-list{margin-top:24px;max-width:760px}.faq-list details{border-bottom:1px solid var(--line);padding:16px 0}.faq-list summary{cursor:pointer;font-weight:700}.faq-list p{margin:12px 0 0}</style></head>
+.site-photo{margin:24px 0 0}.site-photo img{width:100%;display:block;max-height:520px;object-fit:cover;border-radius:16px}.site-photo figcaption{margin-top:12px;color:var(--ink)}.faq-list{margin-top:24px;max-width:760px}.faq-list details{border-bottom:1px solid var(--line);padding:16px 0}.faq-list summary{cursor:pointer;font-weight:700}.faq-list p{margin:12px 0 0}
+.location-early{padding-block:clamp(28px,5vw,64px);scroll-margin-top:96px}
+.location-early__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(18px,4vw,48px);align-items:center}
+.location-early .map-frame{margin:0}.location-early .map-frame iframe{height:clamp(265px,32vw,350px)}
+.location-early__actions{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-top:20px}
+.location-early__actions a:last-child{padding-block:12px;text-decoration:underline}
+.capacity-grid{margin-top:24px}.capacity-grid ul{margin:16px 0 0;padding-inline-start:20px}.capacity-grid li+li{margin-top:8px}
+.capacity-note{margin-top:20px;max-width:76ch}.capacity-note a{text-decoration:underline}
+@media(max-width:700px){.location-early__grid{grid-template-columns:minmax(0,1fr)}.hero__actions{flex-wrap:wrap}}
+</style></head>
 <body>
   <noscript><div><img src="https://mc.yandex.ru/watch/114973442" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
   <header class="header"><div class="container header__inner">
     <a class="logo" href="#top" aria-label="ЧипСклад"><span class="logo__mark">C</span><span>Чип<span>Склад</span></span></a>
-    <nav class="nav" aria-label="Навигация"><a href="#advantages">Преимущества</a><a href="#sizes">Боксы</a><a href="#location">Адрес</a></nav>
+    <nav class="nav" aria-label="Навигация"><a href="#location">Как проехать</a><a href="#sizes">Тарифы</a><a href="#capacity">Вместимость</a></nav>
     <a class="phone" href="tel:+74957553015">+7 (495) 755-30-15</a>
     <a class="button button--small" href="#request">Подобрать бокс</a>
   </div></header>
@@ -39,8 +48,20 @@
         <p class="eyebrow">Ржавки · рядом с Зеленоградом</p>
         <h1>Контейнеры под склад<br><em>15 и 30 м²</em></h1>
         <p class="hero__lead">От 12 900 ₽ в месяц. Склад для вещей, мебели или товаров в Ржавках рядом с Зеленоградом.</p>
-        <div class="hero__actions"><a class="button" href="#sizes">Посмотреть цены</a><a class="hero__link" href="tel:+74957553015">Позвонить</a></div>
+        <div class="hero__actions"><a class="button" href="#sizes">Посмотреть цены</a><a class="hero__link" href="#location">Как проехать</a><a class="hero__link" href="tel:+74957553015">Позвонить</a></div>
         <ul class="hero__facts"><li>15 и 30 м²</li><li>доступ 24/7</li><li>охрана и камеры</li></ul>
+      </div>
+    </section>
+
+    <section class="section section--soft location-early" id="location" aria-labelledby="location-title">
+      <div class="container location-early__grid">
+        <div>
+          <p class="eyebrow eyebrow--dark">Как проехать</p>
+          <h2 id="location-title">Склад в Ржавках, рядом с Зеленоградом</h2>
+          <p class="section__text">Ленинградское шоссе, 37-й км, стр. 1. Карта отмечает площадку. Перед первым визитом уточните, где въезд, особенно если едете на грузовой машине.</p>
+          <div class="location-early__actions"><a class="button" href="https://yandex.ru/maps/?rtext=~56.001449%2C37.242292&amp;rtt=auto" target="_blank" rel="noopener noreferrer">Построить маршрут</a><a href="tel:+74957553015">Уточнить въезд</a></div>
+        </div>
+        <div class="map-frame"><iframe title="Площадка ЧипСклад в Ржавках на Яндекс Картах" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=37.242292%2C56.001449&amp;z=16&amp;pt=37.242292%2C56.001449%2Cpm2rdm&amp;l=map"></iframe></div>
       </div>
     </section>
 
@@ -55,14 +76,26 @@
 <article class="card"><span>Компактный</span><h3>15 м²</h3><div class="tariff"><strong>12 900 ₽</strong> / месяц</div><p>Для коробок, шин, велосипедов и разобранной мебели — например, на время ремонта.</p><a href="tel:+74957553015" aria-label="Позвонить и узнать наличие склада 15 квадратных метров">Узнать наличие 15 м² →</a></article>
 <article class="card"><span>Вдвое больше площади за +4 000 ₽/мес.</span><h3>30 м²</h3><div class="tariff"><strong>16 900 ₽</strong> / месяц</div><p>Для переезда, крупной мебели, стеллажей, инвентаря или запаса товаров для маркетплейса.</p><a href="tel:+74957553015" aria-label="Позвонить и узнать наличие склада 30 квадратных метров">Узнать наличие 30 м² →</a></article>
 </div></div></section>
-<section class="section" id="storage"><div class="container split"><div><p class="eyebrow eyebrow--dark">Условия хранения</p><h2>Как устроен контейнерный склад</h2><p class="section__text">Контейнеры не отапливаются: зимой внутри может быть холодно, а температура зависит от погоды. Высота потолка — около 2,5 м.</p></div><div class="features"><article><h3>Что можно хранить</h3><p>Коробки, шины, инвентарь, мебель и товары, не требующие стабильной температуры или влажности.</p></article><article><h3>Когда нужен тёплый склад</h3><p>Если условия хранения запрещают заморозку или требуют постоянной температуры, лучше выбрать отапливаемое помещение.</p></article></div></div></section>
+    <section class="section" id="capacity" aria-labelledby="capacity-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--dark">Выбор размера</p>
+        <h2 id="capacity-title">Что поместится в контейнер</h2>
+        <div class="cards tariff-grid capacity-grid">
+          <article class="card"><span>20-футовый контейнер</span><h3>15 м²</h3><p><strong>Около 35 м³</strong> · наружные габариты по полу около 6,06 × 2,44 м.</p><ul><li>Вещи из одно- или двухкомнатной квартиры: разобранная мебель, техника и коробки.</li><li>Шины, велосипеды, инструмент или небольшой запас товаров.</li><li>Ориентир для бизнеса — около 11 европаллет при плотной расстановке.</li></ul></article>
+          <article class="card"><span>40-футовый контейнер</span><h3>30 м²</h3><p><strong>Около 75 м³</strong> · наружные габариты по полу около 12,0 × 2,44 м.</p><ul><li>Мебель при переезде из трёхкомнатной квартиры, оборудование и стеллажи.</li><li>Стройматериалы в подходящей упаковке, товарный запас магазина или селлера.</li><li>Ориентир для бизнеса — около 22 европаллет при плотной расстановке.</li></ul></article>
+        </div>
+        <p class="capacity-note">Это примеры, а не гарантия вместимости. Если нужен проход к вещам, оставьте место между рядами. Перед арендой сверяйте внутренние размеры и дверной проём конкретного бокса. <a href="tel:+74957553015">Уточнить размеры по телефону</a>.</p>
+      </div>
+    </section>
+
+<section class="section section--soft" id="storage"><div class="container split"><div><p class="eyebrow eyebrow--dark">Условия хранения</p><h2>Как устроен контейнерный склад</h2><p class="section__text">Контейнеры не отапливаются: зимой внутри может быть холодно, а температура зависит от погоды. Высота потолка — около 2,5 м.</p></div><div class="features"><article><h3>Что можно хранить</h3><p>Шины, сухой инструмент, мебель и товар в упаковке — если им не вредят мороз и перепады влажности. Сверьте условия хранения техники по инструкции и слейте воду из приборов, в которых она может остаться.</p></article><article><h3>Когда нужен тёплый склад</h3><p>Для продуктов, лекарств, жидкостей, красок и других вещей, чувствительных к морозу, подойдёт помещение с нужным температурным режимом. Перечень допустимых к хранению вещей уточняйте по договору.</p></article></div></div></section>
 
     <section class="section section--soft" id="photos"><div class="container"><p class="eyebrow eyebrow--dark">Фото площадки</p><h2>Как выглядят контейнеры</h2><figure class="site-photo"><img src="assets/rzhavki-containers.webp" alt="Ряд складских контейнеров на площадке в Ржавках" loading="lazy" decoding="async"><figcaption>Складские контейнеры в Ржавках. Позвоните, чтобы уточнить наличие и договориться о просмотре.</figcaption></figure></div></section>
 <section class="section process"><div class="container"><p class="eyebrow eyebrow--dark">Как начать</p><h2>Три шага до свободного пространства</h2><div class="steps"><article><i>1</i><h3>Позвоните нам</h3><p>Расскажите, что планируете хранить и на какой срок.</p></article><article><i>2</i><h3>Выберите бокс</h3><p>Менеджер уточнит наличие и ответит на вопросы.</p></article><article><i>3</i><h3>Привезите вещи</h3><p>Заключите договор, получите доступ и пользуйтесь складом.</p></article></div></div></section>
 
-    <section class="section section--soft" id="location"><div class="container"><p class="eyebrow eyebrow--dark">Расположение</p><h2>Склад в Ржавках, рядом с Зеленоградом</h2><p class="section__text">Ленинградское шоссе, 37-й км, стр. 1. Перед первым визитом уточните въезд на площадку по телефону.</p><div class="map-frame"><iframe title="Поиск адреса склада на Яндекс Картах" loading="lazy" src="https://yandex.ru/map-widget/v1/?text=%D0%A0%D0%B6%D0%B0%D0%B2%D0%BA%D0%B8%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%2037-%D0%B9%20%D0%BA%D0%BC%2C%20%D1%81%D1%82%D1%80.%201&amp;z=15"></iframe></div><a class="button" href="https://yandex.ru/maps/?text=%D0%A0%D0%B6%D0%B0%D0%B2%D0%BA%D0%B8%2C%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B5%20%D1%88%D0%BE%D1%81%D1%81%D0%B5%2C%2037-%D0%B9%20%D0%BA%D0%BC%2C%20%D1%81%D1%82%D1%80.%201" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах ↗</a></div></section>
 
-    <section class="section" id="faq"><div class="container"><h2>Частые вопросы</h2><div class="faq-list"><details><summary>Как выбрать размер?</summary><p>Для сезонных вещей, коробок и части мебели начните с 15 м². Для крупного переезда или товарного запаса рассмотрите 30 м². Если сомневаетесь, позвоните и назовите самые габаритные вещи.</p></details><details><summary>Что можно хранить зимой?</summary><p>Контейнеры не отапливаются. Сверьте требования производителя: если вещи нельзя замораживать или им нужна стабильная влажность, лучше выбрать другое помещение.</p></details><details><summary>Можно посмотреть контейнер до аренды?</summary><p>Позвоните, чтобы узнать наличие нужного размера и согласовать просмотр.</p></details></div></div></section>
+    <section class="section section--soft" id="services"><div class="container split"><div><p class="eyebrow eyebrow--dark">Переезд и аренда</p><h2>Что уточнить до заезда</h2><p class="section__text">Скажите менеджеру, откуда везёте вещи, какой нужен транспорт и когда планируете заехать.</p></div><div class="features"><article><h3>Доставка и погрузка</h3><p>Заранее уточните, можно ли организовать доставку, упаковку и погрузку-разгрузку и сколько это будет стоить.</p></article><article><h3>Условия для ИП и ООО</h3><p>Заранее уточните порядок оплаты, условия договора и комплект закрывающих документов.</p></article></div></div></section>
+<section class="section" id="faq"><div class="container"><h2>Частые вопросы</h2><div class="faq-list"><details><summary>Когда можно приехать за вещами?</summary><p>Доступ к арендованному контейнеру круглосуточный после оформления договора. Для первого визита созвонитесь с менеджером, чтобы уточнить въезд.</p></details><details><summary>На что смотреть, если вещи крупные?</summary><p>Сравните размеры самого крупного предмета с дверным проёмом. Учитывайте упаковку, возможность разобрать мебель и место для прохода.</p></details><details><summary>Как выбрать размер?</summary><p>Для сезонных вещей, коробок и части мебели начните с 15 м². Для крупного переезда или товарного запаса рассмотрите 30 м². Если сомневаетесь, позвоните и назовите самые габаритные вещи.</p></details><details><summary>Что можно хранить зимой?</summary><p>Контейнеры не отапливаются. Сверьте требования производителя: если вещи нельзя замораживать или им нужна стабильная влажность, лучше выбрать другое помещение.</p></details><details><summary>Можно посмотреть контейнер до аренды?</summary><p>Позвоните, чтобы узнать наличие нужного размера и согласовать просмотр.</p></details></div></div></section>
 <section class="request" id="request"><div class="container request__box"><div><p class="eyebrow">Подберём подходящий бокс</p><h2>Узнайте, какой бокс свободен</h2><p>Скажите, какой размер вам нужен: 15 или 30 м². Менеджер проверит наличие и подскажет, как подъехать.</p></div><div class="request__actions"><a class="button button--light" href="tel:+74957553015">Узнать наличие по телефону</a><a class="request__phone" href="tel:+74957553015">+7 (495) 755-30-15</a></div></div></section>
   </main>
   <footer class="footer"><div class="container footer__inner"><a class="logo logo--footer" href="#top"><span class="logo__mark">C</span><span>Чип<span>Склад</span></span></a><p>Индивидуальное хранение в Ржавках</p><p>© <span id="year"></span> ЧипСклад</p></div></footer>
